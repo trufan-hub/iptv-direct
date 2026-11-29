@@ -1,9 +1,9 @@
 {
-  "generated_utc": "2026-11-29T13:26:16.303821+00:00",
+  "generated_utc": "2026-11-29T19:18:58.637965+00:00",
   "catalog_count": 169,
   "published": 169,
-  "verified": 164,
-  "unverified": 5,
+  "verified": 163,
+  "unverified": 6,
   "api_updated": 109,
   "previous_used": 60,
   "bootstrap_used": 0,
@@ -147,9 +147,9 @@
     {
       "name": "TLC",
       "rutube_id": "7c3d1a4cc0b4dff1176aa2dbb0b90000",
-      "status": "verified",
+      "status": "candidate_unverified",
       "api_status": "http_404",
-      "probe": "manifest_ok",
+      "probe": "unverified:HTTPError",
       "source": "previous"
     },
     {
