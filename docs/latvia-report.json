@@ -1,10 +1,10 @@
 {
-  "generated_utc": "2026-12-02T14:58:53.736379+00:00",
+  "generated_utc": "2026-12-02T20:45:22.578662+00:00",
   "catalog_channels": 5,
   "verified_manifests": 5,
   "guide_channels": 4,
-  "programmes": 490,
-  "descriptions": 348,
+  "programmes": 494,
+  "descriptions": 361,
   "source_epg": "https://epgshare01.online/epgshare01/epg_ripper_LV1.xml.gz",
   "source_epg_channels": 105,
   "known_logo_count": 5,
@@ -20,7 +20,7 @@
           "status": "HTTP 200"
         }
       ],
-      "epg_programmes": 156
+      "epg_programmes": 160
     },
     {
       "id": "lv.ltv7",
