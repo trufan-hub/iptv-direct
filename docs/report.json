@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-04T02:43:39.674520+00:00",
+  "generated_utc": "2026-12-04T07:49:38.674257+00:00",
   "catalog_count": 169,
   "published": 169,
-  "verified": 163,
-  "unverified": 6,
-  "api_updated": 108,
-  "previous_used": 61,
+  "verified": 164,
+  "unverified": 5,
+  "api_updated": 109,
+  "previous_used": 60,
   "bootstrap_used": 0,
   "channels": [
     {
@@ -1187,10 +1187,10 @@
     {
       "name": "Record Phonk",
       "rutube_id": "f972da70f03eee3d14fcff4113a8b6e4",
-      "status": "candidate_unverified",
-      "api_status": "url_unverified:unverified:HTTPError",
-      "probe": "unverified:HTTPError",
-      "source": "previous"
+      "status": "verified",
+      "api_status": "resolved",
+      "probe": "manifest_ok",
+      "source": "rutube_api"
     },
     {
       "name": "Record Chill House",
