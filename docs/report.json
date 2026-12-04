@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-04T13:43:36.427348+00:00",
+  "generated_utc": "2026-12-04T19:31:07.044560+00:00",
   "catalog_count": 169,
   "published": 169,
-  "verified": 164,
-  "unverified": 5,
-  "api_updated": 109,
-  "previous_used": 60,
+  "verified": 163,
+  "unverified": 6,
+  "api_updated": 108,
+  "previous_used": 61,
   "bootstrap_used": 0,
   "channels": [
     {
@@ -219,9 +219,9 @@
     {
       "name": "Латиноамериканские фильмы",
       "rutube_id": "4d06d4d152d087f3792a5b15dc729562",
-      "status": "verified",
+      "status": "candidate_unverified",
       "api_status": "http_404",
-      "probe": "manifest_ok",
+      "probe": "unverified:HTTPError",
       "source": "previous"
     },
     {
@@ -948,9 +948,9 @@
       "name": "Спас",
       "rutube_id": "2bbfa9ebf9d79ade480d7281fcef1008",
       "status": "verified",
-      "api_status": "resolved",
+      "api_status": "url_unverified:unverified:TimeoutError",
       "probe": "manifest_ok",
-      "source": "rutube_api"
+      "source": "previous"
     },
     {
       "name": "Наше Аниме",
