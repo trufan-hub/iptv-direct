@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-05T13:29:25.613280+00:00",
+  "generated_utc": "2026-12-05T19:18:18.458545+00:00",
   "catalog_count": 169,
   "published": 169,
   "verified": 162,
   "unverified": 7,
-  "api_updated": 107,
-  "previous_used": 62,
+  "api_updated": 108,
+  "previous_used": 61,
   "bootstrap_used": 0,
   "channels": [
     {
@@ -932,9 +932,9 @@
       "name": "10 канал",
       "rutube_id": "c9e26bf5c003fd8d477200065ca1a05f",
       "status": "verified",
-      "api_status": "url_unverified:unverified:HTTPError",
+      "api_status": "resolved",
       "probe": "manifest_ok",
-      "source": "previous"
+      "source": "rutube_api"
     },
     {
       "name": "Канал 12",
