@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-04T19:31:07.044560+00:00",
+  "generated_utc": "2026-12-05T01:51:05.550055+00:00",
   "catalog_count": 169,
   "published": 169,
   "verified": 163,
   "unverified": 6,
-  "api_updated": 108,
-  "previous_used": 61,
+  "api_updated": 109,
+  "previous_used": 60,
   "bootstrap_used": 0,
   "channels": [
     {
@@ -948,9 +948,9 @@
       "name": "Спас",
       "rutube_id": "2bbfa9ebf9d79ade480d7281fcef1008",
       "status": "verified",
-      "api_status": "url_unverified:unverified:TimeoutError",
+      "api_status": "resolved",
       "probe": "manifest_ok",
-      "source": "previous"
+      "source": "rutube_api"
     },
     {
       "name": "Наше Аниме",
