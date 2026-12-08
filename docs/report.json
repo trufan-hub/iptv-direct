@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-08T13:42:10.047131+00:00",
+  "generated_utc": "2026-12-08T19:27:05.779926+00:00",
   "catalog_count": 169,
   "published": 169,
-  "verified": 164,
-  "unverified": 5,
-  "api_updated": 109,
-  "previous_used": 60,
+  "verified": 161,
+  "unverified": 8,
+  "api_updated": 108,
+  "previous_used": 61,
   "bootstrap_used": 0,
   "channels": [
     {
@@ -131,25 +131,25 @@
     {
       "name": "Discovery Channel",
       "rutube_id": "6422d62f7e1f87bc3aec45b462cd89ea",
-      "status": "verified",
+      "status": "candidate_unverified",
       "api_status": "http_404",
-      "probe": "manifest_ok",
+      "probe": "unverified:HTTPError",
       "source": "previous"
     },
     {
       "name": "National Geographic",
       "rutube_id": "2619fc295c16585ef018041d88f14db0",
-      "status": "verified",
+      "status": "candidate_unverified",
       "api_status": "http_404",
-      "probe": "manifest_ok",
+      "probe": "unverified:HTTPError",
       "source": "previous"
     },
     {
       "name": "TLC",
       "rutube_id": "7c3d1a4cc0b4dff1176aa2dbb0b90000",
-      "status": "verified",
+      "status": "candidate_unverified",
       "api_status": "http_404",
-      "probe": "manifest_ok",
+      "probe": "unverified:HTTPError",
       "source": "previous"
     },
     {
@@ -1028,9 +1028,9 @@
       "name": "Ключайка",
       "rutube_id": "ed497bdb28846536f3928849f8f7e469",
       "status": "verified",
-      "api_status": "resolved",
+      "api_status": "url_unverified:unverified:TimeoutError",
       "probe": "manifest_ok",
-      "source": "rutube_api"
+      "source": "previous"
     },
     {
       "name": "Музыкальные клипы",
