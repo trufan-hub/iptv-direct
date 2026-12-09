@@ -1,9 +1,9 @@
 {
-  "generated_utc": "2026-12-09T01:44:35.447363+00:00",
+  "generated_utc": "2026-12-09T08:19:14.736519+00:00",
   "catalog_count": 169,
   "published": 169,
-  "verified": 163,
-  "unverified": 6,
+  "verified": 162,
+  "unverified": 7,
   "api_updated": 109,
   "previous_used": 60,
   "bootstrap_used": 0,
@@ -131,9 +131,9 @@
     {
       "name": "Discovery Channel",
       "rutube_id": "6422d62f7e1f87bc3aec45b462cd89ea",
-      "status": "verified",
+      "status": "candidate_unverified",
       "api_status": "http_404",
-      "probe": "manifest_ok",
+      "probe": "unverified:HTTPError",
       "source": "previous"
     },
     {
