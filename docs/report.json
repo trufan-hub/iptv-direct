@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-08T19:27:05.779926+00:00",
+  "generated_utc": "2026-12-09T01:44:35.447363+00:00",
   "catalog_count": 169,
   "published": 169,
-  "verified": 161,
-  "unverified": 8,
-  "api_updated": 108,
-  "previous_used": 61,
+  "verified": 163,
+  "unverified": 6,
+  "api_updated": 109,
+  "previous_used": 60,
   "bootstrap_used": 0,
   "channels": [
     {
@@ -131,25 +131,25 @@
     {
       "name": "Discovery Channel",
       "rutube_id": "6422d62f7e1f87bc3aec45b462cd89ea",
-      "status": "candidate_unverified",
+      "status": "verified",
       "api_status": "http_404",
-      "probe": "unverified:HTTPError",
+      "probe": "manifest_ok",
       "source": "previous"
     },
     {
       "name": "National Geographic",
       "rutube_id": "2619fc295c16585ef018041d88f14db0",
-      "status": "candidate_unverified",
+      "status": "verified",
       "api_status": "http_404",
-      "probe": "unverified:HTTPError",
+      "probe": "manifest_ok",
       "source": "previous"
     },
     {
       "name": "TLC",
       "rutube_id": "7c3d1a4cc0b4dff1176aa2dbb0b90000",
-      "status": "candidate_unverified",
+      "status": "verified",
       "api_status": "http_404",
-      "probe": "unverified:HTTPError",
+      "probe": "manifest_ok",
       "source": "previous"
     },
     {
@@ -1028,9 +1028,9 @@
       "name": "Ключайка",
       "rutube_id": "ed497bdb28846536f3928849f8f7e469",
       "status": "verified",
-      "api_status": "url_unverified:unverified:TimeoutError",
+      "api_status": "resolved",
       "probe": "manifest_ok",
-      "source": "previous"
+      "source": "rutube_api"
     },
     {
       "name": "Музыкальные клипы",
@@ -1259,9 +1259,9 @@
     {
       "name": "TNT SPORTS 1 HD",
       "rutube_id": "3aa782bace452e7c4b9f81d767512147",
-      "status": "verified",
+      "status": "candidate_unverified",
       "api_status": "http_404",
-      "probe": "manifest_ok",
+      "probe": "unverified:HTTPError",
       "source": "previous"
     },
     {
