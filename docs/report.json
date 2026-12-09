@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-09T14:09:14.278748+00:00",
+  "generated_utc": "2026-12-09T19:29:53.837997+00:00",
   "catalog_count": 169,
   "published": 169,
-  "verified": 160,
-  "unverified": 9,
-  "api_updated": 108,
-  "previous_used": 61,
+  "verified": 158,
+  "unverified": 11,
+  "api_updated": 109,
+  "previous_used": 60,
   "bootstrap_used": 0,
   "channels": [
     {
@@ -508,9 +508,9 @@
       "name": "Вся Уфа",
       "rutube_id": "5a88a8d75565c5cdebeb11d87bfc61e9",
       "status": "verified",
-      "api_status": "url_unverified:unverified:TimeoutError",
+      "api_status": "resolved",
       "probe": "manifest_ok",
-      "source": "previous"
+      "source": "rutube_api"
     },
     {
       "name": "Мы",
@@ -1267,9 +1267,9 @@
     {
       "name": "Red Bull TV",
       "rutube_id": "45b30eef1b89857182b03db2c25631d9",
-      "status": "verified",
+      "status": "candidate_unverified",
       "api_status": "http_404",
-      "probe": "manifest_ok",
+      "probe": "unverified:HTTPError",
       "source": "previous"
     },
     {
@@ -1291,9 +1291,9 @@
     {
       "name": "Sky Sports Golf",
       "rutube_id": "a7a17d6b994f02a80aebd69435266b58",
-      "status": "verified",
+      "status": "candidate_unverified",
       "api_status": "http_404",
-      "probe": "manifest_ok",
+      "probe": "unverified:TimeoutError",
       "source": "previous"
     },
     {
