@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-09T02:02:04.574353+00:00",
+  "generated_utc": "2026-12-09T08:45:30.810924+00:00",
   "catalog_channels": 5,
-  "verified_manifests": 5,
+  "verified_manifests": 4,
   "guide_channels": 4,
   "programmes": 485,
   "descriptions": 343,
@@ -64,12 +64,12 @@
     {
       "id": "lv.vdtv",
       "name": "Vidusdaugavas Televīzija",
-      "verified": true,
+      "verified": false,
       "probe": [
         {
           "url": "https://straume.vdtv.lv/vdtv2/index.m3u8",
-          "verified": true,
-          "status": "HTTP 200"
+          "verified": false,
+          "status": "HTTP 403"
         }
       ],
       "epg_programmes": 153
