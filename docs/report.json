@@ -1,12 +1,12 @@
 {
-  "generated_utc": "2026-12-09T22:22:41.704092+00:00",
+  "generated_utc": "2026-12-10T02:10:01.828066+00:00",
   "catalog_count": 169,
   "published": 169,
   "verified": 159,
   "unverified": 10,
   "api_updated": 109,
-  "previous_used": 59,
-  "bootstrap_used": 1,
+  "previous_used": 60,
+  "bootstrap_used": 0,
   "channels": [
     {
       "name": "Rutube TV",
@@ -1038,7 +1038,7 @@
       "status": "verified",
       "api_status": "http_404",
       "probe": "manifest_ok",
-      "source": "bootstrap"
+      "source": "previous"
     },
     {
       "name": "Смотри Радио",
