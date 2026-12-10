@@ -1,9 +1,9 @@
 {
-  "generated_utc": "2026-12-10T02:10:01.828066+00:00",
+  "generated_utc": "2026-12-10T08:31:40.114859+00:00",
   "catalog_count": 169,
   "published": 169,
-  "verified": 159,
-  "unverified": 10,
+  "verified": 155,
+  "unverified": 14,
   "api_updated": 109,
   "previous_used": 60,
   "bootstrap_used": 0,
@@ -1035,9 +1035,9 @@
     {
       "name": "Музыкальные клипы",
       "rutube_id": "e7e04192431a24a750fd8704fa221461",
-      "status": "verified",
+      "status": "candidate_unverified",
       "api_status": "http_404",
-      "probe": "manifest_ok",
+      "probe": "unverified:HTTPError",
       "source": "previous"
     },
     {
@@ -1283,17 +1283,17 @@
     {
       "name": "SKY SPORTS CRICKET",
       "rutube_id": "7c13a51576b9ff2601f08f5d57dd5169",
-      "status": "verified",
+      "status": "candidate_unverified",
       "api_status": "http_404",
-      "probe": "manifest_ok",
+      "probe": "unverified:HTTPError",
       "source": "previous"
     },
     {
       "name": "Sky Sports Golf",
       "rutube_id": "a7a17d6b994f02a80aebd69435266b58",
-      "status": "verified",
+      "status": "candidate_unverified",
       "api_status": "http_404",
-      "probe": "manifest_ok",
+      "probe": "unverified:HTTPError",
       "source": "previous"
     },
     {
@@ -1307,9 +1307,9 @@
     {
       "name": "Sky Sports Racing",
       "rutube_id": "362d68a2d5d5b48dbf23522573e64d57",
-      "status": "verified",
+      "status": "candidate_unverified",
       "api_status": "http_404",
-      "probe": "manifest_ok",
+      "probe": "unverified:HTTPError",
       "source": "previous"
     },
     {
