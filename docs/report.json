@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-11T02:04:49.585498+00:00",
+  "generated_utc": "2026-12-11T08:16:00.721998+00:00",
   "catalog_count": 169,
   "published": 169,
-  "verified": 163,
-  "unverified": 6,
-  "api_updated": 109,
-  "previous_used": 60,
+  "verified": 164,
+  "unverified": 5,
+  "api_updated": 110,
+  "previous_used": 59,
   "bootstrap_used": 0,
   "channels": [
     {
@@ -779,10 +779,10 @@
     {
       "name": "ТОЛК",
       "rutube_id": "0115cdc35fb5234242a89de98137dca9",
-      "status": "candidate_unverified",
-      "api_status": "url_unverified:unverified:HTTPError",
-      "probe": "unverified:HTTPError",
-      "source": "previous"
+      "status": "verified",
+      "api_status": "resolved",
+      "probe": "manifest_ok",
+      "source": "rutube_api"
     },
     {
       "name": "ННТВ",
