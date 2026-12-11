@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-11T14:03:11.290175+00:00",
+  "generated_utc": "2026-12-11T19:49:20.659145+00:00",
   "catalog_count": 169,
   "published": 169,
   "verified": 164,
   "unverified": 5,
-  "api_updated": 110,
-  "previous_used": 59,
+  "api_updated": 109,
+  "previous_used": 60,
   "bootstrap_used": 0,
   "channels": [
     {
@@ -828,9 +828,9 @@
       "name": "Царьград",
       "rutube_id": "91815da4edb167b5bd617bae490e57da",
       "status": "verified",
-      "api_status": "resolved",
+      "api_status": "url_unverified:unverified:HTTPError",
       "probe": "manifest_ok",
-      "source": "rutube_api"
+      "source": "previous"
     },
     {
       "name": "Омск ТВ",
