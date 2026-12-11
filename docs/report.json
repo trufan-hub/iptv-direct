@@ -1,9 +1,9 @@
 {
-  "generated_utc": "2026-12-10T19:52:53.935864+00:00",
+  "generated_utc": "2026-12-11T02:04:49.585498+00:00",
   "catalog_count": 169,
   "published": 169,
-  "verified": 162,
-  "unverified": 7,
+  "verified": 163,
+  "unverified": 6,
   "api_updated": 109,
   "previous_used": 60,
   "bootstrap_used": 0,
@@ -1035,9 +1035,9 @@
     {
       "name": "Музыкальные клипы",
       "rutube_id": "e7e04192431a24a750fd8704fa221461",
-      "status": "candidate_unverified",
+      "status": "verified",
       "api_status": "http_404",
-      "probe": "unverified:HTTPError",
+      "probe": "manifest_ok",
       "source": "previous"
     },
     {
