@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-13T13:49:46.848993+00:00",
+  "generated_utc": "2026-12-13T19:36:38.525842+00:00",
   "catalog_count": 169,
   "published": 169,
-  "verified": 163,
-  "unverified": 6,
-  "api_updated": 109,
-  "previous_used": 60,
+  "verified": 164,
+  "unverified": 5,
+  "api_updated": 110,
+  "previous_used": 59,
   "bootstrap_used": 0,
   "channels": [
     {
@@ -764,9 +764,9 @@
       "name": "НТС (Иркутск)",
       "rutube_id": "b4c501ea4129408a3c195f9ae4359c0e",
       "status": "verified",
-      "api_status": "url_unverified:unverified:HTTPError",
+      "api_status": "resolved",
       "probe": "manifest_ok",
-      "source": "previous"
+      "source": "rutube_api"
     },
     {
       "name": "Евразия",
@@ -971,9 +971,9 @@
     {
       "name": "Анимач",
       "rutube_id": "b3019a8983105f5e33f038246f860c32",
-      "status": "candidate_unverified",
+      "status": "verified",
       "api_status": "http_404",
-      "probe": "unverified:HTTPError",
+      "probe": "manifest_ok",
       "source": "previous"
     },
     {
