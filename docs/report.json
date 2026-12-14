@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-14T02:09:15.640982+00:00",
+  "generated_utc": "2026-12-14T08:55:30.706858+00:00",
   "catalog_count": 169,
   "published": 169,
-  "verified": 164,
-  "unverified": 5,
-  "api_updated": 110,
-  "previous_used": 59,
+  "verified": 163,
+  "unverified": 6,
+  "api_updated": 108,
+  "previous_used": 61,
   "bootstrap_used": 0,
   "channels": [
     {
@@ -764,9 +764,9 @@
       "name": "НТС (Иркутск)",
       "rutube_id": "b4c501ea4129408a3c195f9ae4359c0e",
       "status": "verified",
-      "api_status": "resolved",
+      "api_status": "url_unverified:unverified:HTTPError",
       "probe": "manifest_ok",
-      "source": "rutube_api"
+      "source": "previous"
     },
     {
       "name": "Евразия",
@@ -1235,10 +1235,10 @@
     {
       "name": "VIVA Russia HD",
       "rutube_id": "f712ae5ff3db23ec09b3674133d44daa",
-      "status": "verified",
-      "api_status": "resolved",
-      "probe": "manifest_ok",
-      "source": "rutube_api"
+      "status": "candidate_unverified",
+      "api_status": "url_unverified:unverified:HTTPError",
+      "probe": "unverified:HTTPError",
+      "source": "previous"
     },
     {
       "name": "Матч ТВ HD",
