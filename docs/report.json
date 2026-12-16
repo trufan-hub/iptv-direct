@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-15T14:09:26.183540+00:00",
+  "generated_utc": "2026-12-16T08:42:17.243233+00:00",
   "catalog_count": 169,
   "published": 169,
-  "verified": 164,
-  "unverified": 5,
-  "api_updated": 110,
-  "previous_used": 59,
+  "verified": 163,
+  "unverified": 6,
+  "api_updated": 109,
+  "previous_used": 60,
   "bootstrap_used": 0,
   "channels": [
     {
@@ -555,10 +555,10 @@
     {
       "name": "Сангат",
       "rutube_id": "dce1080977de5e89dcbd1dd24d014b4e",
-      "status": "verified",
-      "api_status": "resolved",
-      "probe": "manifest_ok",
-      "source": "rutube_api"
+      "status": "candidate_unverified",
+      "api_status": "url_unverified:unverified:HTTPError",
+      "probe": "unverified:HTTPError",
+      "source": "previous"
     },
     {
       "name": "Волга",
