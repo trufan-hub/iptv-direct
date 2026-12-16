@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-16T08:42:17.243233+00:00",
+  "generated_utc": "2026-12-16T21:13:48.902076+00:00",
   "catalog_count": 169,
   "published": 169,
   "verified": 163,
   "unverified": 6,
-  "api_updated": 109,
-  "previous_used": 60,
+  "api_updated": 111,
+  "previous_used": 58,
   "bootstrap_used": 0,
   "channels": [
     {
@@ -196,9 +196,9 @@
       "name": "Дорамы",
       "rutube_id": "5e3edd063411550ed6b67a8c0d7c96ea",
       "status": "verified",
-      "api_status": "http_404",
+      "api_status": "resolved",
       "probe": "manifest_ok",
-      "source": "previous"
+      "source": "rutube_api"
     },
     {
       "name": "Индийские фильмы",
@@ -555,10 +555,10 @@
     {
       "name": "Сангат",
       "rutube_id": "dce1080977de5e89dcbd1dd24d014b4e",
-      "status": "candidate_unverified",
-      "api_status": "url_unverified:unverified:HTTPError",
-      "probe": "unverified:HTTPError",
-      "source": "previous"
+      "status": "verified",
+      "api_status": "resolved",
+      "probe": "manifest_ok",
+      "source": "rutube_api"
     },
     {
       "name": "Волга",
@@ -612,9 +612,9 @@
       "name": "Абакан 24",
       "rutube_id": "7c5ae60686a94e04691f6917e1dec066",
       "status": "verified",
-      "api_status": "resolved",
+      "api_status": "url_unverified:unverified:TimeoutError",
       "probe": "manifest_ok",
-      "source": "rutube_api"
+      "source": "previous"
     },
     {
       "name": "Саратов 24",
@@ -1036,9 +1036,9 @@
       "name": "Музыкальные клипы",
       "rutube_id": "e7e04192431a24a750fd8704fa221461",
       "status": "verified",
-      "api_status": "http_404",
+      "api_status": "resolved",
       "probe": "manifest_ok",
-      "source": "previous"
+      "source": "rutube_api"
     },
     {
       "name": "Смотри Радио",
@@ -1259,9 +1259,9 @@
     {
       "name": "TNT SPORTS 1 HD",
       "rutube_id": "3aa782bace452e7c4b9f81d767512147",
-      "status": "verified",
+      "status": "candidate_unverified",
       "api_status": "http_404",
-      "probe": "manifest_ok",
+      "probe": "unverified:HTTPError",
       "source": "previous"
     },
     {
