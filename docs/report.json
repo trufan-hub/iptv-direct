@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-16T21:13:48.902076+00:00",
+  "generated_utc": "2026-12-17T06:06:05.086396+00:00",
   "catalog_count": 169,
   "published": 169,
-  "verified": 163,
-  "unverified": 6,
-  "api_updated": 111,
-  "previous_used": 58,
+  "verified": 164,
+  "unverified": 5,
+  "api_updated": 112,
+  "previous_used": 57,
   "bootstrap_used": 0,
   "channels": [
     {
@@ -612,9 +612,9 @@
       "name": "Абакан 24",
       "rutube_id": "7c5ae60686a94e04691f6917e1dec066",
       "status": "verified",
-      "api_status": "url_unverified:unverified:TimeoutError",
+      "api_status": "resolved",
       "probe": "manifest_ok",
-      "source": "previous"
+      "source": "rutube_api"
     },
     {
       "name": "Саратов 24",
@@ -1259,9 +1259,9 @@
     {
       "name": "TNT SPORTS 1 HD",
       "rutube_id": "3aa782bace452e7c4b9f81d767512147",
-      "status": "candidate_unverified",
+      "status": "verified",
       "api_status": "http_404",
-      "probe": "unverified:HTTPError",
+      "probe": "manifest_ok",
       "source": "previous"
     },
     {
