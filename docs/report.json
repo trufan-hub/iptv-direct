@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-17T13:26:05.241269+00:00",
+  "generated_utc": "2026-12-17T22:14:50.883102+00:00",
   "catalog_count": 169,
   "published": 169,
-  "verified": 163,
-  "unverified": 6,
-  "api_updated": 109,
-  "previous_used": 60,
+  "verified": 164,
+  "unverified": 5,
+  "api_updated": 110,
+  "previous_used": 59,
   "bootstrap_used": 0,
   "channels": [
     {
@@ -579,10 +579,10 @@
     {
       "name": "ЛТВ (Люберцы)",
       "rutube_id": "067561b5754d0b7844762fa92939716b",
-      "status": "candidate_unverified",
-      "api_status": "url_unverified:unverified:HTTPError",
-      "probe": "unverified:HTTPError",
-      "source": "previous"
+      "status": "verified",
+      "api_status": "resolved",
+      "probe": "manifest_ok",
+      "source": "rutube_api"
     },
     {
       "name": "Канал 78",
