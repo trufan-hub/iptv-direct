@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-19T12:30:07.911475+00:00",
+  "generated_utc": "2026-12-19T21:29:06.739529+00:00",
   "catalog_count": 169,
   "published": 169,
-  "verified": 164,
-  "unverified": 5,
-  "api_updated": 110,
-  "previous_used": 59,
+  "verified": 162,
+  "unverified": 7,
+  "api_updated": 108,
+  "previous_used": 61,
   "bootstrap_used": 0,
   "channels": [
     {
@@ -187,10 +187,10 @@
     {
       "name": "Кино и Жизнь",
       "rutube_id": "09e51eefa939595a4ac67182c6fb3e4e",
-      "status": "verified",
-      "api_status": "resolved",
-      "probe": "manifest_ok",
-      "source": "rutube_api"
+      "status": "candidate_unverified",
+      "api_status": "url_unverified:unverified:HTTPError",
+      "probe": "unverified:HTTPError",
+      "source": "previous"
     },
     {
       "name": "Дорамы",
@@ -1027,10 +1027,10 @@
     {
       "name": "Ключайка",
       "rutube_id": "ed497bdb28846536f3928849f8f7e469",
-      "status": "verified",
-      "api_status": "resolved",
-      "probe": "manifest_ok",
-      "source": "rutube_api"
+      "status": "candidate_unverified",
+      "api_status": "url_unverified:unverified:HTTPError",
+      "probe": "unverified:HTTPError",
+      "source": "previous"
     },
     {
       "name": "Музыкальные клипы",
