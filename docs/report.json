@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-18T22:10:46.516255+00:00",
+  "generated_utc": "2026-12-19T05:27:19.638132+00:00",
   "catalog_count": 169,
   "published": 169,
   "verified": 164,
   "unverified": 5,
-  "api_updated": 109,
-  "previous_used": 60,
+  "api_updated": 110,
+  "previous_used": 59,
   "bootstrap_used": 0,
   "channels": [
     {
@@ -236,9 +236,9 @@
       "name": "Детективы каждый день",
       "rutube_id": "e05401be60a9cc719fa7075b6e77b86d",
       "status": "verified",
-      "api_status": "url_unverified:unverified:TimeoutError",
+      "api_status": "resolved",
       "probe": "manifest_ok",
-      "source": "previous"
+      "source": "rutube_api"
     },
     {
       "name": "Фантастические фильмы",
