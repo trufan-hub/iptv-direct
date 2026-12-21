@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-21T05:53:25.796322+00:00",
+  "generated_utc": "2026-12-21T15:46:28.262784+00:00",
   "catalog_count": 169,
   "published": 169,
-  "verified": 159,
-  "unverified": 10,
-  "api_updated": 105,
-  "previous_used": 64,
+  "verified": 161,
+  "unverified": 8,
+  "api_updated": 107,
+  "previous_used": 62,
   "bootstrap_used": 0,
   "channels": [
     {
@@ -187,10 +187,10 @@
     {
       "name": "Кино и Жизнь",
       "rutube_id": "09e51eefa939595a4ac67182c6fb3e4e",
-      "status": "candidate_unverified",
-      "api_status": "url_unverified:unverified:HTTPError",
-      "probe": "unverified:HTTPError",
-      "source": "previous"
+      "status": "verified",
+      "api_status": "resolved",
+      "probe": "manifest_ok",
+      "source": "rutube_api"
     },
     {
       "name": "Дорамы",
@@ -595,10 +595,10 @@
     {
       "name": "Волга 24",
       "rutube_id": "e30732c0045af997cb7312822534522f",
-      "status": "candidate_unverified",
-      "api_status": "url_unverified:unverified:HTTPError",
-      "probe": "unverified:HTTPError",
-      "source": "previous"
+      "status": "verified",
+      "api_status": "resolved",
+      "probe": "manifest_ok",
+      "source": "rutube_api"
     },
     {
       "name": "Башкортостан 24",
@@ -819,10 +819,10 @@
     {
       "name": "Юрган",
       "rutube_id": "601ca3d760de90391c18772e43d5190e",
-      "status": "candidate_unverified",
-      "api_status": "url_unverified:unverified:HTTPError",
-      "probe": "unverified:HTTPError",
-      "source": "previous"
+      "status": "verified",
+      "api_status": "resolved",
+      "probe": "manifest_ok",
+      "source": "rutube_api"
     },
     {
       "name": "Царьград",
@@ -859,10 +859,10 @@
     {
       "name": "Ямал-Регион",
       "rutube_id": "c0de1d61969a7fbdf6c68ca0b8a67769",
-      "status": "verified",
-      "api_status": "resolved",
-      "probe": "manifest_ok",
-      "source": "rutube_api"
+      "status": "candidate_unverified",
+      "api_status": "url_unverified:unverified:HTTPError",
+      "probe": "unverified:HTTPError",
+      "source": "previous"
     },
     {
       "name": "БТВ",
