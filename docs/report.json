@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-23T14:03:56.048060+00:00",
+  "generated_utc": "2026-12-23T23:13:14.182760+00:00",
   "catalog_count": 169,
   "published": 169,
   "verified": 160,
@@ -835,10 +835,10 @@
     {
       "name": "Омск ТВ",
       "rutube_id": "9927a61345cbec5aac6558f6c5454d61",
-      "status": "verified",
-      "api_status": "resolved",
-      "probe": "manifest_ok",
-      "source": "rutube_api"
+      "status": "candidate_unverified",
+      "api_status": "url_unverified:unverified:HTTPError",
+      "probe": "unverified:HTTPError",
+      "source": "previous"
     },
     {
       "name": "ТБВ",
@@ -859,10 +859,10 @@
     {
       "name": "Ямал-Регион",
       "rutube_id": "c0de1d61969a7fbdf6c68ca0b8a67769",
-      "status": "candidate_unverified",
-      "api_status": "url_unverified:unverified:HTTPError",
-      "probe": "unverified:HTTPError",
-      "source": "previous"
+      "status": "verified",
+      "api_status": "resolved",
+      "probe": "manifest_ok",
+      "source": "rutube_api"
     },
     {
       "name": "БТВ",
