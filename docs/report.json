@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-23T23:13:14.182760+00:00",
+  "generated_utc": "2026-12-24T06:22:45.985349+00:00",
   "catalog_count": 169,
   "published": 169,
-  "verified": 160,
-  "unverified": 9,
-  "api_updated": 109,
-  "previous_used": 60,
+  "verified": 161,
+  "unverified": 8,
+  "api_updated": 110,
+  "previous_used": 59,
   "bootstrap_used": 0,
   "channels": [
     {
@@ -835,10 +835,10 @@
     {
       "name": "Омск ТВ",
       "rutube_id": "9927a61345cbec5aac6558f6c5454d61",
-      "status": "candidate_unverified",
-      "api_status": "url_unverified:unverified:HTTPError",
-      "probe": "unverified:HTTPError",
-      "source": "previous"
+      "status": "verified",
+      "api_status": "resolved",
+      "probe": "manifest_ok",
+      "source": "rutube_api"
     },
     {
       "name": "ТБВ",
