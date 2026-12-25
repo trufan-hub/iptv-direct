@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-24T18:56:06.491866+00:00",
+  "generated_utc": "2026-12-25T06:24:40.783613+00:00",
   "catalog_count": 169,
   "published": 169,
-  "verified": 157,
-  "unverified": 12,
-  "api_updated": 110,
-  "previous_used": 59,
+  "verified": 158,
+  "unverified": 11,
+  "api_updated": 108,
+  "previous_used": 61,
   "bootstrap_used": 0,
   "channels": [
     {
@@ -116,9 +116,9 @@
       "name": "Охотник и рыболов",
       "rutube_id": "1da5d92af8c55b16241f1eb12a27f00c",
       "status": "verified",
-      "api_status": "resolved",
+      "api_status": "url_unverified:unverified:HTTPError",
       "probe": "manifest_ok",
-      "source": "rutube_api"
+      "source": "previous"
     },
     {
       "name": "Документалки и шоу",
@@ -628,9 +628,9 @@
       "name": "Липецк 24",
       "rutube_id": "b04fc212802bbf7ec94768c029e54aa9",
       "status": "verified",
-      "api_status": "url_unverified:unverified:HTTPError",
+      "api_status": "resolved",
       "probe": "manifest_ok",
-      "source": "previous"
+      "source": "rutube_api"
     },
     {
       "name": "Ариг Ус 24",
@@ -916,9 +916,9 @@
       "name": "Прима",
       "rutube_id": "3fd26103b82508289ef7b7f60c77d9c8",
       "status": "verified",
-      "api_status": "resolved",
+      "api_status": "url_unverified:unverified:HTTPError",
       "probe": "manifest_ok",
-      "source": "rutube_api"
+      "source": "previous"
     },
     {
       "name": "АСТВ",
@@ -948,16 +948,16 @@
       "name": "Спас",
       "rutube_id": "2bbfa9ebf9d79ade480d7281fcef1008",
       "status": "verified",
-      "api_status": "resolved",
+      "api_status": "url_unverified:unverified:HTTPError",
       "probe": "manifest_ok",
-      "source": "rutube_api"
+      "source": "previous"
     },
     {
       "name": "Наше Аниме",
       "rutube_id": "ec5267347fa50d03edba227906eba679",
-      "status": "candidate_unverified",
+      "status": "verified",
       "api_status": "http_404",
-      "probe": "unverified:HTTPError",
+      "probe": "manifest_ok",
       "source": "previous"
     },
     {
