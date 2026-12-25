@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-25T06:24:40.783613+00:00",
+  "generated_utc": "2026-12-25T18:50:22.153594+00:00",
   "catalog_count": 169,
   "published": 169,
   "verified": 158,
@@ -116,9 +116,9 @@
       "name": "Охотник и рыболов",
       "rutube_id": "1da5d92af8c55b16241f1eb12a27f00c",
       "status": "verified",
-      "api_status": "url_unverified:unverified:HTTPError",
+      "api_status": "resolved",
       "probe": "manifest_ok",
-      "source": "previous"
+      "source": "rutube_api"
     },
     {
       "name": "Документалки и шоу",
@@ -563,10 +563,10 @@
     {
       "name": "Волга",
       "rutube_id": "bed2dcda74004e4e9a61966d2848c027",
-      "status": "verified",
-      "api_status": "resolved",
-      "probe": "manifest_ok",
-      "source": "rutube_api"
+      "status": "candidate_unverified",
+      "api_status": "http_404",
+      "probe": "unverified:HTTPError",
+      "source": "previous"
     },
     {
       "name": "Илли ТВ",
@@ -595,10 +595,10 @@
     {
       "name": "Волга 24",
       "rutube_id": "e30732c0045af997cb7312822534522f",
-      "status": "verified",
-      "api_status": "resolved",
-      "probe": "manifest_ok",
-      "source": "rutube_api"
+      "status": "candidate_unverified",
+      "api_status": "http_404",
+      "probe": "unverified:HTTPError",
+      "source": "previous"
     },
     {
       "name": "Башкортостан 24",
@@ -787,10 +787,10 @@
     {
       "name": "ННТВ",
       "rutube_id": "333f94ef9af118c0ac51006243053e07",
-      "status": "verified",
-      "api_status": "resolved",
-      "probe": "manifest_ok",
-      "source": "rutube_api"
+      "status": "candidate_unverified",
+      "api_status": "http_404",
+      "probe": "unverified:HTTPError",
+      "source": "previous"
     },
     {
       "name": "МТВ Волгоград",
@@ -916,9 +916,9 @@
       "name": "Прима",
       "rutube_id": "3fd26103b82508289ef7b7f60c77d9c8",
       "status": "verified",
-      "api_status": "url_unverified:unverified:HTTPError",
+      "api_status": "resolved",
       "probe": "manifest_ok",
-      "source": "previous"
+      "source": "rutube_api"
     },
     {
       "name": "АСТВ",
@@ -948,9 +948,9 @@
       "name": "Спас",
       "rutube_id": "2bbfa9ebf9d79ade480d7281fcef1008",
       "status": "verified",
-      "api_status": "url_unverified:unverified:HTTPError",
+      "api_status": "resolved",
       "probe": "manifest_ok",
-      "source": "previous"
+      "source": "rutube_api"
     },
     {
       "name": "Наше Аниме",
@@ -1283,17 +1283,17 @@
     {
       "name": "SKY SPORTS CRICKET",
       "rutube_id": "7c13a51576b9ff2601f08f5d57dd5169",
-      "status": "candidate_unverified",
+      "status": "verified",
       "api_status": "http_404",
-      "probe": "unverified:HTTPError",
+      "probe": "manifest_ok",
       "source": "previous"
     },
     {
       "name": "Sky Sports Golf",
       "rutube_id": "a7a17d6b994f02a80aebd69435266b58",
-      "status": "candidate_unverified",
+      "status": "verified",
       "api_status": "http_404",
-      "probe": "unverified:HTTPError",
+      "probe": "manifest_ok",
       "source": "previous"
     },
     {
@@ -1307,9 +1307,9 @@
     {
       "name": "Sky Sports Racing",
       "rutube_id": "362d68a2d5d5b48dbf23522573e64d57",
-      "status": "candidate_unverified",
+      "status": "verified",
       "api_status": "http_404",
-      "probe": "unverified:HTTPError",
+      "probe": "manifest_ok",
       "source": "previous"
     },
     {
