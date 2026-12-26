@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-26T06:12:05.724070+00:00",
+  "generated_utc": "2026-12-26T13:25:59.881325+00:00",
   "catalog_count": 169,
   "published": 169,
   "verified": 157,
   "unverified": 12,
-  "api_updated": 109,
-  "previous_used": 60,
+  "api_updated": 101,
+  "previous_used": 68,
   "bootstrap_used": 0,
   "channels": [
     {
@@ -196,9 +196,9 @@
       "name": "Дорамы",
       "rutube_id": "5e3edd063411550ed6b67a8c0d7c96ea",
       "status": "verified",
-      "api_status": "resolved",
+      "api_status": "http_404",
       "probe": "manifest_ok",
-      "source": "rutube_api"
+      "source": "previous"
     },
     {
       "name": "Индийские фильмы",
@@ -388,9 +388,9 @@
       "name": "Плюс минус 16",
       "rutube_id": "99d4597cea881a27cf7dd6e65a74dade",
       "status": "verified",
-      "api_status": "resolved",
+      "api_status": "url_unverified:unverified:HTTPError",
       "probe": "manifest_ok",
-      "source": "rutube_api"
+      "source": "previous"
     },
     {
       "name": "Сургут 86 FHD",
@@ -508,9 +508,9 @@
       "name": "Вся Уфа",
       "rutube_id": "5a88a8d75565c5cdebeb11d87bfc61e9",
       "status": "verified",
-      "api_status": "resolved",
+      "api_status": "url_unverified:unverified:HTTPError",
       "probe": "manifest_ok",
-      "source": "rutube_api"
+      "source": "previous"
     },
     {
       "name": "Мы",
@@ -556,9 +556,9 @@
       "name": "Сангат",
       "rutube_id": "dce1080977de5e89dcbd1dd24d014b4e",
       "status": "verified",
-      "api_status": "resolved",
+      "api_status": "url_unverified:unverified:HTTPError",
       "probe": "manifest_ok",
-      "source": "rutube_api"
+      "source": "previous"
     },
     {
       "name": "Волга",
@@ -820,9 +820,9 @@
       "name": "Юрган",
       "rutube_id": "601ca3d760de90391c18772e43d5190e",
       "status": "verified",
-      "api_status": "resolved",
+      "api_status": "url_unverified:unverified:HTTPError",
       "probe": "manifest_ok",
-      "source": "rutube_api"
+      "source": "previous"
     },
     {
       "name": "Царьград",
@@ -860,9 +860,9 @@
       "name": "Ямал-Регион",
       "rutube_id": "c0de1d61969a7fbdf6c68ca0b8a67769",
       "status": "verified",
-      "api_status": "resolved",
+      "api_status": "url_unverified:unverified:HTTPError",
       "probe": "manifest_ok",
-      "source": "rutube_api"
+      "source": "previous"
     },
     {
       "name": "БТВ",
@@ -1036,9 +1036,9 @@
       "name": "Музыкальные клипы",
       "rutube_id": "e7e04192431a24a750fd8704fa221461",
       "status": "verified",
-      "api_status": "resolved",
+      "api_status": "http_404",
       "probe": "manifest_ok",
-      "source": "rutube_api"
+      "source": "previous"
     },
     {
       "name": "Смотри Радио",
@@ -1156,9 +1156,9 @@
       "name": "Record Гоп FM",
       "rutube_id": "b575eaf54bd00d5fb079c55988bc0f24",
       "status": "verified",
-      "api_status": "resolved",
+      "api_status": "url_unverified:unverified:HTTPError",
       "probe": "manifest_ok",
-      "source": "rutube_api"
+      "source": "previous"
     },
     {
       "name": "Record Megamix",
