@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-25T18:50:22.153594+00:00",
+  "generated_utc": "2026-12-26T06:12:05.724070+00:00",
   "catalog_count": 169,
   "published": 169,
-  "verified": 158,
-  "unverified": 11,
-  "api_updated": 108,
-  "previous_used": 61,
+  "verified": 157,
+  "unverified": 12,
+  "api_updated": 109,
+  "previous_used": 60,
   "bootstrap_used": 0,
   "channels": [
     {
@@ -196,9 +196,9 @@
       "name": "Дорамы",
       "rutube_id": "5e3edd063411550ed6b67a8c0d7c96ea",
       "status": "verified",
-      "api_status": "http_404",
+      "api_status": "resolved",
       "probe": "manifest_ok",
-      "source": "previous"
+      "source": "rutube_api"
     },
     {
       "name": "Индийские фильмы",
@@ -1027,18 +1027,18 @@
     {
       "name": "Ключайка",
       "rutube_id": "ed497bdb28846536f3928849f8f7e469",
-      "status": "verified",
-      "api_status": "resolved",
-      "probe": "manifest_ok",
-      "source": "rutube_api"
+      "status": "candidate_unverified",
+      "api_status": "url_unverified:unverified:HTTPError",
+      "probe": "unverified:HTTPError",
+      "source": "previous"
     },
     {
       "name": "Музыкальные клипы",
       "rutube_id": "e7e04192431a24a750fd8704fa221461",
       "status": "verified",
-      "api_status": "http_404",
+      "api_status": "resolved",
       "probe": "manifest_ok",
-      "source": "previous"
+      "source": "rutube_api"
     },
     {
       "name": "Смотри Радио",
