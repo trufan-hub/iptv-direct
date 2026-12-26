@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-26T13:25:59.881325+00:00",
+  "generated_utc": "2026-12-26T22:01:58.387419+00:00",
   "catalog_count": 169,
   "published": 169,
   "verified": 157,
   "unverified": 12,
-  "api_updated": 101,
-  "previous_used": 68,
+  "api_updated": 107,
+  "previous_used": 62,
   "bootstrap_used": 0,
   "channels": [
     {
@@ -388,9 +388,9 @@
       "name": "Плюс минус 16",
       "rutube_id": "99d4597cea881a27cf7dd6e65a74dade",
       "status": "verified",
-      "api_status": "url_unverified:unverified:HTTPError",
+      "api_status": "resolved",
       "probe": "manifest_ok",
-      "source": "previous"
+      "source": "rutube_api"
     },
     {
       "name": "Сургут 86 FHD",
@@ -508,9 +508,9 @@
       "name": "Вся Уфа",
       "rutube_id": "5a88a8d75565c5cdebeb11d87bfc61e9",
       "status": "verified",
-      "api_status": "url_unverified:unverified:HTTPError",
+      "api_status": "resolved",
       "probe": "manifest_ok",
-      "source": "previous"
+      "source": "rutube_api"
     },
     {
       "name": "Мы",
@@ -556,9 +556,9 @@
       "name": "Сангат",
       "rutube_id": "dce1080977de5e89dcbd1dd24d014b4e",
       "status": "verified",
-      "api_status": "url_unverified:unverified:HTTPError",
+      "api_status": "resolved",
       "probe": "manifest_ok",
-      "source": "previous"
+      "source": "rutube_api"
     },
     {
       "name": "Волга",
@@ -820,9 +820,9 @@
       "name": "Юрган",
       "rutube_id": "601ca3d760de90391c18772e43d5190e",
       "status": "verified",
-      "api_status": "url_unverified:unverified:HTTPError",
+      "api_status": "resolved",
       "probe": "manifest_ok",
-      "source": "previous"
+      "source": "rutube_api"
     },
     {
       "name": "Царьград",
@@ -860,9 +860,9 @@
       "name": "Ямал-Регион",
       "rutube_id": "c0de1d61969a7fbdf6c68ca0b8a67769",
       "status": "verified",
-      "api_status": "url_unverified:unverified:HTTPError",
+      "api_status": "resolved",
       "probe": "manifest_ok",
-      "source": "previous"
+      "source": "rutube_api"
     },
     {
       "name": "БТВ",
@@ -1156,9 +1156,9 @@
       "name": "Record Гоп FM",
       "rutube_id": "b575eaf54bd00d5fb079c55988bc0f24",
       "status": "verified",
-      "api_status": "url_unverified:unverified:HTTPError",
+      "api_status": "resolved",
       "probe": "manifest_ok",
-      "source": "previous"
+      "source": "rutube_api"
     },
     {
       "name": "Record Megamix",
