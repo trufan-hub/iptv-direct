@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-27T05:59:03.783322+00:00",
+  "generated_utc": "2026-12-27T13:36:53.034426+00:00",
   "catalog_count": 169,
   "published": 169,
-  "verified": 156,
-  "unverified": 13,
-  "api_updated": 109,
-  "previous_used": 60,
+  "verified": 157,
+  "unverified": 12,
+  "api_updated": 107,
+  "previous_used": 62,
   "bootstrap_used": 0,
   "channels": [
     {
@@ -196,9 +196,9 @@
       "name": "Дорамы",
       "rutube_id": "5e3edd063411550ed6b67a8c0d7c96ea",
       "status": "verified",
-      "api_status": "resolved",
+      "api_status": "http_404",
       "probe": "manifest_ok",
-      "source": "rutube_api"
+      "source": "previous"
     },
     {
       "name": "Индийские фильмы",
@@ -299,9 +299,9 @@
     {
       "name": "Amazon Prime Video Romance",
       "rutube_id": "7758ac4d77fac95e187144ee2c8b368d",
-      "status": "candidate_unverified",
+      "status": "verified",
       "api_status": "http_404",
-      "probe": "unverified:HTTPError",
+      "probe": "manifest_ok",
       "source": "previous"
     },
     {
@@ -1036,9 +1036,9 @@
       "name": "Музыкальные клипы",
       "rutube_id": "e7e04192431a24a750fd8704fa221461",
       "status": "verified",
-      "api_status": "resolved",
+      "api_status": "http_404",
       "probe": "manifest_ok",
-      "source": "rutube_api"
+      "source": "previous"
     },
     {
       "name": "Смотри Радио",
