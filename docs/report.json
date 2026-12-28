@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-27T22:27:35.551389+00:00",
+  "generated_utc": "2026-12-28T22:42:00.294614+00:00",
   "catalog_count": 169,
   "published": 169,
-  "verified": 158,
-  "unverified": 11,
-  "api_updated": 108,
-  "previous_used": 61,
+  "verified": 160,
+  "unverified": 9,
+  "api_updated": 105,
+  "previous_used": 64,
   "bootstrap_used": 0,
   "channels": [
     {
@@ -100,7 +100,7 @@
       "name": "CGTN Русский",
       "rutube_id": "f785d738a845cc80658e887843a18ed9",
       "status": "candidate_unverified",
-      "api_status": "url_unverified:unverified:HTTPError",
+      "api_status": "http_404",
       "probe": "unverified:HTTPError",
       "source": "previous"
     },
@@ -131,25 +131,25 @@
     {
       "name": "Discovery Channel",
       "rutube_id": "6422d62f7e1f87bc3aec45b462cd89ea",
-      "status": "candidate_unverified",
+      "status": "verified",
       "api_status": "http_404",
-      "probe": "unverified:HTTPError",
+      "probe": "manifest_ok",
       "source": "previous"
     },
     {
       "name": "National Geographic",
       "rutube_id": "2619fc295c16585ef018041d88f14db0",
-      "status": "candidate_unverified",
+      "status": "verified",
       "api_status": "http_404",
-      "probe": "unverified:HTTPError",
+      "probe": "manifest_ok",
       "source": "previous"
     },
     {
       "name": "TLC",
       "rutube_id": "7c3d1a4cc0b4dff1176aa2dbb0b90000",
-      "status": "candidate_unverified",
+      "status": "verified",
       "api_status": "http_404",
-      "probe": "unverified:HTTPError",
+      "probe": "manifest_ok",
       "source": "previous"
     },
     {
@@ -484,7 +484,7 @@
       "name": "РБК",
       "rutube_id": "75957f55ed1e9b4e0ec00f8dd9594fcc",
       "status": "candidate_unverified",
-      "api_status": "url_unverified:unverified:HTTPError",
+      "api_status": "http_404",
       "probe": "unverified:HTTPError",
       "source": "previous"
     },
@@ -755,10 +755,10 @@
     {
       "name": "Самотлор (Нижневартовск)",
       "rutube_id": "695f0fdefc96b6f7f2b4a311b71f596b",
-      "status": "verified",
-      "api_status": "resolved",
-      "probe": "manifest_ok",
-      "source": "rutube_api"
+      "status": "candidate_unverified",
+      "api_status": "url_unverified:unverified:HTTPError",
+      "probe": "unverified:HTTPError",
+      "source": "previous"
     },
     {
       "name": "НТС (Иркутск)",
@@ -1108,17 +1108,17 @@
       "name": "МузСоюз",
       "rutube_id": "d1dff14680d4c84e27908983375f7e89",
       "status": "verified",
-      "api_status": "resolved",
+      "api_status": "url_unverified:unverified:URLError",
       "probe": "manifest_ok",
-      "source": "rutube_api"
+      "source": "previous"
     },
     {
       "name": "Record Супердискотека 90х",
       "rutube_id": "351f0e84a7db69a73658bbf61debcf62",
       "status": "verified",
-      "api_status": "resolved",
+      "api_status": "url_unverified:unverified:URLError",
       "probe": "manifest_ok",
-      "source": "rutube_api"
+      "source": "previous"
     },
     {
       "name": "Record Big Hits",
