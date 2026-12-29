@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-28T22:42:00.294614+00:00",
+  "generated_utc": "2026-12-29T07:23:18.563272+00:00",
   "catalog_count": 169,
   "published": 169,
-  "verified": 160,
-  "unverified": 9,
-  "api_updated": 105,
-  "previous_used": 64,
+  "verified": 161,
+  "unverified": 8,
+  "api_updated": 106,
+  "previous_used": 63,
   "bootstrap_used": 0,
   "channels": [
     {
@@ -755,10 +755,10 @@
     {
       "name": "Самотлор (Нижневартовск)",
       "rutube_id": "695f0fdefc96b6f7f2b4a311b71f596b",
-      "status": "candidate_unverified",
-      "api_status": "url_unverified:unverified:HTTPError",
-      "probe": "unverified:HTTPError",
-      "source": "previous"
+      "status": "verified",
+      "api_status": "resolved",
+      "probe": "manifest_ok",
+      "source": "rutube_api"
     },
     {
       "name": "НТС (Иркутск)",
@@ -884,9 +884,9 @@
       "name": "Первый Ярославский",
       "rutube_id": "b7d879feefadde4e04e516dde89012cd",
       "status": "verified",
-      "api_status": "resolved",
+      "api_status": "url_unverified:unverified:HTTPError",
       "probe": "manifest_ok",
-      "source": "rutube_api"
+      "source": "previous"
     },
     {
       "name": "ОТР",
@@ -1027,10 +1027,10 @@
     {
       "name": "Ключайка",
       "rutube_id": "ed497bdb28846536f3928849f8f7e469",
-      "status": "verified",
-      "api_status": "resolved",
-      "probe": "manifest_ok",
-      "source": "rutube_api"
+      "status": "candidate_unverified",
+      "api_status": "url_unverified:unverified:HTTPError",
+      "probe": "unverified:HTTPError",
+      "source": "previous"
     },
     {
       "name": "Музыкальные клипы",
@@ -1108,17 +1108,17 @@
       "name": "МузСоюз",
       "rutube_id": "d1dff14680d4c84e27908983375f7e89",
       "status": "verified",
-      "api_status": "url_unverified:unverified:URLError",
+      "api_status": "resolved",
       "probe": "manifest_ok",
-      "source": "previous"
+      "source": "rutube_api"
     },
     {
       "name": "Record Супердискотека 90х",
       "rutube_id": "351f0e84a7db69a73658bbf61debcf62",
       "status": "verified",
-      "api_status": "url_unverified:unverified:URLError",
+      "api_status": "resolved",
       "probe": "manifest_ok",
-      "source": "previous"
+      "source": "rutube_api"
     },
     {
       "name": "Record Big Hits",
@@ -1259,9 +1259,9 @@
     {
       "name": "TNT SPORTS 1 HD",
       "rutube_id": "3aa782bace452e7c4b9f81d767512147",
-      "status": "candidate_unverified",
+      "status": "verified",
       "api_status": "http_404",
-      "probe": "unverified:HTTPError",
+      "probe": "manifest_ok",
       "source": "previous"
     },
     {
