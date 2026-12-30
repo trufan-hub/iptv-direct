@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-30T06:48:36.704515+00:00",
+  "generated_utc": "2026-12-30T19:42:49.352310+00:00",
   "catalog_count": 169,
   "published": 169,
   "verified": 161,
@@ -579,10 +579,10 @@
     {
       "name": "ЛТВ (Люберцы)",
       "rutube_id": "067561b5754d0b7844762fa92939716b",
-      "status": "verified",
-      "api_status": "resolved",
-      "probe": "manifest_ok",
-      "source": "rutube_api"
+      "status": "candidate_unverified",
+      "api_status": "url_unverified:unverified:HTTPError",
+      "probe": "unverified:HTTPError",
+      "source": "previous"
     },
     {
       "name": "Канал 78",
@@ -1027,10 +1027,10 @@
     {
       "name": "Ключайка",
       "rutube_id": "ed497bdb28846536f3928849f8f7e469",
-      "status": "candidate_unverified",
-      "api_status": "url_unverified:unverified:HTTPError",
-      "probe": "unverified:HTTPError",
-      "source": "previous"
+      "status": "verified",
+      "api_status": "resolved",
+      "probe": "manifest_ok",
+      "source": "rutube_api"
     },
     {
       "name": "Музыкальные клипы",
