@@ -1,10 +1,10 @@
 {
-  "generated_utc": "2026-12-31T07:21:42.949798+00:00",
+  "generated_utc": "2026-12-31T20:13:29.133760+00:00",
   "catalog_channels": 5,
   "verified_manifests": 4,
   "guide_channels": 4,
-  "programmes": 409,
-  "descriptions": 290,
+  "programmes": 395,
+  "descriptions": 276,
   "source_epg": "https://epgshare01.online/epgshare01/epg_ripper_LV1.xml.gz",
   "source_epg_channels": 105,
   "known_logo_count": 5,
@@ -20,7 +20,7 @@
           "status": "HTTP 200"
         }
       ],
-      "epg_programmes": 131
+      "epg_programmes": 136
     },
     {
       "id": "lv.ltv7",
@@ -33,7 +33,7 @@
           "status": "HTTP 200"
         }
       ],
-      "epg_programmes": 75
+      "epg_programmes": 63
     },
     {
       "id": "lv.retv",
@@ -59,7 +59,7 @@
           "status": "HTTP 200"
         }
       ],
-      "epg_programmes": 67
+      "epg_programmes": 66
     },
     {
       "id": "lv.vdtv",
@@ -72,7 +72,7 @@
           "status": "HTTP 404"
         }
       ],
-      "epg_programmes": 136
+      "epg_programmes": 130
     }
   ]
 }
