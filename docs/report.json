@@ -1,12 +1,12 @@
 {
-  "generated_utc": "2026-12-31T19:58:39.681536+00:00",
+  "generated_utc": "2027-01-01T07:14:16.283580+00:00",
   "catalog_count": 169,
   "published": 169,
-  "verified": 160,
-  "unverified": 9,
-  "api_updated": 106,
-  "previous_used": 63,
-  "bootstrap_used": 0,
+  "verified": 155,
+  "unverified": 14,
+  "api_updated": 99,
+  "previous_used": 69,
+  "bootstrap_used": 1,
   "channels": [
     {
       "name": "Rutube TV",
@@ -28,9 +28,9 @@
       "name": "НТВ HD",
       "rutube_id": "c37cd74192c6bc3d6cd6077c0c4fd686",
       "status": "verified",
-      "api_status": "resolved",
+      "api_status": "url_unverified:unverified:URLError",
       "probe": "manifest_ok",
-      "source": "rutube_api"
+      "source": "previous"
     },
     {
       "name": "ТНТ HD",
@@ -84,9 +84,9 @@
       "name": "Суббота!",
       "rutube_id": "310744c10a5809da38aa445c952976da",
       "status": "verified",
-      "api_status": "resolved",
+      "api_status": "http_404",
       "probe": "manifest_ok",
-      "source": "rutube_api"
+      "source": "previous"
     },
     {
       "name": "Ю",
@@ -116,24 +116,24 @@
       "name": "Охотник и рыболов",
       "rutube_id": "1da5d92af8c55b16241f1eb12a27f00c",
       "status": "verified",
-      "api_status": "resolved",
+      "api_status": "url_unverified:unverified:URLError",
       "probe": "manifest_ok",
-      "source": "rutube_api"
+      "source": "bootstrap"
     },
     {
       "name": "Документалки и шоу",
       "rutube_id": "eddcc86d1dee0b5def546ea388eb38ea",
-      "status": "verified",
+      "status": "candidate_unverified",
       "api_status": "http_404",
-      "probe": "manifest_ok",
+      "probe": "unverified:URLError",
       "source": "previous"
     },
     {
       "name": "Discovery Channel",
       "rutube_id": "6422d62f7e1f87bc3aec45b462cd89ea",
-      "status": "verified",
+      "status": "candidate_unverified",
       "api_status": "http_404",
-      "probe": "manifest_ok",
+      "probe": "unverified:URLError",
       "source": "previous"
     },
     {
@@ -164,9 +164,9 @@
       "name": "Тайна",
       "rutube_id": "a11c890a0ec0730ad33bdaaf2d244e1a",
       "status": "verified",
-      "api_status": "resolved",
+      "api_status": "url_unverified:unverified:URLError",
       "probe": "manifest_ok",
-      "source": "rutube_api"
+      "source": "previous"
     },
     {
       "name": "Киножелезо",
@@ -188,9 +188,9 @@
       "name": "Кино и Жизнь",
       "rutube_id": "09e51eefa939595a4ac67182c6fb3e4e",
       "status": "verified",
-      "api_status": "resolved",
+      "api_status": "url_unverified:unverified:URLError",
       "probe": "manifest_ok",
-      "source": "rutube_api"
+      "source": "previous"
     },
     {
       "name": "Дорамы",
@@ -203,9 +203,9 @@
     {
       "name": "Индийские фильмы",
       "rutube_id": "8b077d20877c0cd70b5bc4a090b9f37e",
-      "status": "verified",
+      "status": "candidate_unverified",
       "api_status": "http_404",
-      "probe": "manifest_ok",
+      "probe": "unverified:URLError",
       "source": "previous"
     },
     {
@@ -251,17 +251,17 @@
     {
       "name": "Экшн фильмы",
       "rutube_id": "1786622e52a6864eb3fd66b83733fef5",
-      "status": "verified",
+      "status": "candidate_unverified",
       "api_status": "http_404",
-      "probe": "manifest_ok",
+      "probe": "unverified:URLError",
       "source": "previous"
     },
     {
       "name": "Apple TV+Action Time",
       "rutube_id": "74bb437ef478a52f42198c50d4241dc7",
-      "status": "verified",
+      "status": "candidate_unverified",
       "api_status": "http_404",
-      "probe": "manifest_ok",
+      "probe": "unverified:URLError",
       "source": "previous"
     },
     {
@@ -340,9 +340,9 @@
       "name": "Вселенная DC",
       "rutube_id": "31cd70d4054fbbde3b169d9a6972515c",
       "status": "verified",
-      "api_status": "resolved",
+      "api_status": "url_unverified:unverified:URLError",
       "probe": "manifest_ok",
-      "source": "rutube_api"
+      "source": "previous"
     },
     {
       "name": "Твой кинотеатр",
@@ -356,9 +356,9 @@
       "name": "HHQ",
       "rutube_id": "2d7fa51716500fba52586d594201777f",
       "status": "verified",
-      "api_status": "resolved",
+      "api_status": "url_unverified:unverified:URLError",
       "probe": "manifest_ok",
-      "source": "rutube_api"
+      "source": "previous"
     },
     {
       "name": "Буряад ТВ",
