@@ -1,9 +1,9 @@
 {
-  "generated_utc": "2027-01-02T06:44:42.208049+00:00",
+  "generated_utc": "2027-01-02T18:33:58.658525+00:00",
   "catalog_count": 169,
   "published": 169,
-  "verified": 161,
-  "unverified": 8,
+  "verified": 160,
+  "unverified": 9,
   "api_updated": 107,
   "previous_used": 62,
   "bootstrap_used": 0,
@@ -1259,9 +1259,9 @@
     {
       "name": "TNT SPORTS 1 HD",
       "rutube_id": "3aa782bace452e7c4b9f81d767512147",
-      "status": "verified",
+      "status": "candidate_unverified",
       "api_status": "http_404",
-      "probe": "manifest_ok",
+      "probe": "unverified:HTTPError",
       "source": "previous"
     },
     {
